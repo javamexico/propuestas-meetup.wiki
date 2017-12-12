@@ -1,10 +1,10 @@
-#Lineamientos para propuesta de charla
+# Lineamientos para propuesta de charla
 
 Ya te animaste a dar una charla en JVMMX? Perfecto! Lo primero que debes hacer es registrar tu charla como un issue en este repositorio. Indica el tema y una descripción de lo que vas a exponer.
 
 Si hablar en público te da nervio o miedo, pánico, etc, no te preocupes; en nuestra comunidad hay gente con amplia experiencia dando charlas y están más que dispuestos a ayudarte a preparar la tuya. Por eso hemos preparado este documento, pero además, podemos ayudarte de manera personalizada para que quede lo mejor posible y tú te sientas cómodo y seguro.
 
-##Algunos tips
+## Algunos tips
 
 Estos son algunos tips sencillos para dar tu charla:
 
