@@ -1,5 +1,5 @@
 [[Home](https://github.com/javamexico/propuestas-meetup/wiki)]
-## Aka Tuneame mi charla.
+## Aka Tunéame mi charla.
 
 Sabemos que es no es sencillo preparar una charla, y la cosa se puede complicar más si es la primera vez que te animas a dar una.
 
