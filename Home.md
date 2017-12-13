@@ -17,3 +17,4 @@ Estos son algunos tips sencillos para dar tu charla:
 ## Links
 
 * [Jay Fields' Thoughts - Presenting Lessons I've Learned](http://blog.jayfields.com/2009/12/presenting-lessons-ive-learned.html)
+* [Ask HN: How do you start giving tech talks?](https://news.ycombinator.com/item?id=14873503)
